@@ -2,8 +2,8 @@
 
 Адаптивный сайт эксперта по поступлению: информация о Дарье, этапы профориентации, отзывы и подготовка заявки на консультацию.
 
-- Сайт: https://needashaaa.github.io/mysite/
-- Репозиторий: https://github.com/needashaaa/mysite
+Сайт: https://needashaaa.github.io/portfolio/
+Репозиторий: https://github.com/needashaaa/portfolio
 
 ![Главная страница сайта в светлой теме](docs/screenshot.png)
 
